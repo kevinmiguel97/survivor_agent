@@ -2835,36 +2835,402 @@
           "trap_flags": []
         }
       ]
+    },
+    {
+      "week": 8,
+      "reviewed_at": "2026-11-06T08:42:55-05:00",
+      "board_source": "data/history/week_analysis_2026_wk08.json",
+      "games_final_count": 14,
+      "games_pending_count": 0,
+      "recommendation": "NE",
+      "recommendation_result": "win",
+      "largest_vegas_favorite": {
+        "team": "CIN",
+        "raw_vegas_prob": 0.827,
+        "actual_result": "win"
+      },
+      "trap_flags_grading": [],
+      "no_lazy_favorite_policy_outcome": "no_cost",
+      "brier_score": 0.1992,
+      "teams_graded": 28,
+      "bucket_calibration": [
+        {
+          "bucket": "<50%",
+          "predicted_avg": 0.398,
+          "actual_win_rate": 0.231,
+          "n": 13
+        },
+        {
+          "bucket": "50-59%",
+          "predicted_avg": 0.538,
+          "actual_win_rate": 0.6,
+          "n": 10
+        },
+        {
+          "bucket": "60-69%",
+          "predicted_avg": 0.65,
+          "actual_win_rate": 1.0,
+          "n": 3
+        },
+        {
+          "bucket": "70-79%",
+          "predicted_avg": 0.75,
+          "actual_win_rate": 1.0,
+          "n": 2
+        },
+        {
+          "bucket": "80-89%",
+          "predicted_avg": null,
+          "actual_win_rate": null,
+          "n": 0
+        },
+        {
+          "bucket": "90-100%",
+          "predicted_avg": null,
+          "actual_win_rate": null,
+          "n": 0
+        }
+      ],
+      "team_results": [
+        {
+          "team": "CIN",
+          "opponent": "TEN",
+          "predicted_win_prob": 0.76,
+          "actual_result": "win",
+          "brier_component": 0.0576,
+          "recap_tier": "deep",
+          "recap": "Our pick (also the excluded largest favorite) survived 43-36 in OT vs 1-6 TEN after trailing 13-0 early and 36-29 with 3:46 left. Burrow threw for 462 yds and 5 TD but also 3 INT (all to Amani Hooker); his 18-yd TD to Higgins tied it, a Dexter Lawrence sack of Ward forced OT, and Burrow ran in the winner. A 'win' that was a coin flip late, consistent with the board's L2/L14 haircut (4-2 record vs -2.0 yds/g efficiency).",
+          "is_largest_vegas_favorite": true,
+          "trap_flags": []
+        },
+        {
+          "team": "JAX",
+          "opponent": "IND",
+          "predicted_win_prob": 0.74,
+          "actual_result": "win",
+          "brier_component": 0.0676,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NE",
+          "opponent": "MIA",
+          "predicted_win_prob": 0.69,
+          "actual_result": "win",
+          "brier_component": 0.0961,
+          "recap_tier": "deep",
+          "recap": "The recommendation won 24-19 at MIA, rallying from 10 down. Maye threw 2 TDs and ran for one despite A.J. Brown, Hollins and RB Henderson being out. Closer than -7.5, in line with the board's get-right and division haircuts.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LA",
+          "opponent": "LAC",
+          "predicted_win_prob": 0.66,
+          "actual_result": "win",
+          "brier_component": 0.1156,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "PIT",
+          "opponent": "CLE",
+          "predicted_win_prob": 0.6,
+          "actual_result": "win",
+          "brier_component": 0.16,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DAL",
+          "opponent": "ARI",
+          "predicted_win_prob": 0.59,
+          "actual_result": "loss",
+          "brier_component": 0.3481,
+          "recap_tier": "deep",
+          "recap": "DAL (0.59, L18-capped) lost 33-30 in OT at home to ARI after leading by 14 in the 4th. Gardner Minshew (in for ARI) threw the tying TD with 6 seconds left, Ryland missed the PAT, then won it with a 42-yd FG in OT. ARI outgained DAL 467-261 and ran for 202. Validates L18 and the sharp line move off 7 toward ARI.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "GB",
+          "opponent": "CAR",
+          "predicted_win_prob": 0.56,
+          "actual_result": "win",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "SEA",
+          "opponent": "CHI",
+          "predicted_win_prob": 0.56,
+          "actual_result": "loss",
+          "brier_component": 0.3136,
+          "recap_tier": "deep",
+          "recap": "SEA (0.56) lost 34-17 at home to CHI on MNF. Without LT Charles Cross, Darnold went 17/34 for 188 with a late INT that set up Swift's 3rd TD; Caleb Williams threw for 247. The L8 matchup haircut (LT out vs a turnover-forcing defense) was correct, and if anything too small.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "WAS",
+          "opponent": "PHI",
+          "predicted_win_prob": 0.55,
+          "actual_result": "win",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "KC",
+          "opponent": "DEN",
+          "predicted_win_prob": 0.55,
+          "actual_result": "loss",
+          "brier_component": 0.3025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LV",
+          "opponent": "NYJ",
+          "predicted_win_prob": 0.53,
+          "actual_result": "win",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BUF",
+          "opponent": "BAL",
+          "predicted_win_prob": 0.52,
+          "actual_result": "win",
+          "brier_component": 0.2304,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "TB",
+          "opponent": "ATL",
+          "predicted_win_prob": 0.52,
+          "actual_result": "win",
+          "brier_component": 0.2304,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DET",
+          "opponent": "MIN",
+          "predicted_win_prob": 0.5,
+          "actual_result": "win",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIN",
+          "opponent": "DET",
+          "predicted_win_prob": 0.5,
+          "actual_result": "loss",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BAL",
+          "opponent": "BUF",
+          "predicted_win_prob": 0.48,
+          "actual_result": "loss",
+          "brier_component": 0.2304,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ATL",
+          "opponent": "TB",
+          "predicted_win_prob": 0.48,
+          "actual_result": "loss",
+          "brier_component": 0.2304,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NYJ",
+          "opponent": "LV",
+          "predicted_win_prob": 0.47,
+          "actual_result": "loss",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "PHI",
+          "opponent": "WAS",
+          "predicted_win_prob": 0.45,
+          "actual_result": "loss",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DEN",
+          "opponent": "KC",
+          "predicted_win_prob": 0.45,
+          "actual_result": "win",
+          "brier_component": 0.3025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CHI",
+          "opponent": "SEA",
+          "predicted_win_prob": 0.44,
+          "actual_result": "win",
+          "brier_component": 0.3136,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CAR",
+          "opponent": "GB",
+          "predicted_win_prob": 0.44,
+          "actual_result": "loss",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ARI",
+          "opponent": "DAL",
+          "predicted_win_prob": 0.41,
+          "actual_result": "win",
+          "brier_component": 0.3481,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CLE",
+          "opponent": "PIT",
+          "predicted_win_prob": 0.4,
+          "actual_result": "loss",
+          "brier_component": 0.16,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LAC",
+          "opponent": "LA",
+          "predicted_win_prob": 0.34,
+          "actual_result": "loss",
+          "brier_component": 0.1156,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIA",
+          "opponent": "NE",
+          "predicted_win_prob": 0.31,
+          "actual_result": "loss",
+          "brier_component": 0.0961,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "IND",
+          "opponent": "JAX",
+          "predicted_win_prob": 0.26,
+          "actual_result": "loss",
+          "brier_component": 0.0676,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "TEN",
+          "opponent": "CIN",
+          "predicted_win_prob": 0.24,
+          "actual_result": "loss",
+          "brier_component": 0.0576,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        }
+      ]
     }
   ],
   "season_summary": {
-    "weeks_reviewed": 7,
-    "total_teams_graded": 196,
-    "running_brier_score": 0.2285,
+    "weeks_reviewed": 8,
+    "total_teams_graded": 224,
+    "running_brier_score": 0.2249,
     "running_bucket_calibration": [
       {
         "bucket": "<50%",
-        "predicted_avg": 0.379,
-        "actual_win_rate": 0.344,
-        "n": 96
+        "predicted_avg": 0.381,
+        "actual_win_rate": 0.33,
+        "n": 109
       },
       {
         "bucket": "50-59%",
-        "predicted_avg": 0.546,
-        "actual_win_rate": 0.632,
-        "n": 57
+        "predicted_avg": 0.545,
+        "actual_win_rate": 0.627,
+        "n": 67
       },
       {
         "bucket": "60-69%",
-        "predicted_avg": 0.639,
-        "actual_win_rate": 0.636,
-        "n": 22
+        "predicted_avg": 0.64,
+        "actual_win_rate": 0.68,
+        "n": 25
       },
       {
         "bucket": "70-79%",
-        "predicted_avg": 0.734,
-        "actual_win_rate": 0.714,
-        "n": 14
+        "predicted_avg": 0.736,
+        "actual_win_rate": 0.75,
+        "n": 16
       },
       {
         "bucket": "80-89%",
@@ -2880,7 +3246,7 @@
       }
     ],
     "no_lazy_favorite_policy_record": {
-      "no_cost": 4,
+      "no_cost": 5,
       "cost_a_pick": 1,
       "saved_a_pick": 2
     },
@@ -3022,6 +3388,20 @@
       "added_at": "2026-10-29T17:51:48-04:00",
       "criteria_area": "trap_flag_criteria",
       "lesson": "LA's Week 7 trap flag, built on 'own offense compromised' via non-QB absences (WR on IR, kicker change) plus last week's upset, was a false alarm: LA won 35-21. Season trap record: 4 validated / 7 false alarms. The ONLY validated template remains the favorite's own starting QB confirmed OUT plus a line moving against it onto/through a key number (BAL in Week 6). Don't trap-flag on non-QB personnel losses or prior-week results. Leave the week with no trap flag rather than stretch."
+    },
+    {
+      "id": "L20",
+      "added_week": 8,
+      "added_at": "2026-11-06T08:42:55-05:00",
+      "criteria_area": "other",
+      "lesson": "L18 (cap sub-.500 favorites with a negative own yards diff near 0.58) went 2-of-3 in Week 8. DAL (0.59) blew a 14-pt 4th-quarter lead and lost to ARI in OT, and NYJ (0.47) lost to LV, while WAS (0.55) won. The DAL loss was preceded by a SHARP line move off the key number (-7 to -6) toward the dog. When an L18-capped favorite ALSO has sharp money moving its line off 3 or 7, take it into the low 0.50s. That combination is the strongest non-QB upset signal seen so far."
+    },
+    {
+      "id": "L21",
+      "added_week": 8,
+      "added_at": "2026-11-06T08:42:55-05:00",
+      "criteria_area": "vegas_favorite_bias",
+      "lesson": "The largest raw-ML favorite is now 5-3 this season (62.5% vs ~81% implied), and Week 8's CIN (the user's chosen pick) only survived 43-36 in OT against 1-6 TEN after trailing late. Its 4-2 record ran ahead of a -2.0 yds/g efficiency, exactly the L2/L14 flag. The exclusion policy is working as intended. Even when the largest favorite wins, a record-ahead-of-efficiency favorite should be treated as materially riskier than its moneyline, and a lower-priced team with genuinely better efficiency (NE, +60.6 yds/g) is the steadier pick."
     }
   ]
 }
