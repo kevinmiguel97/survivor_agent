@@ -1,0 +1,653 @@
+{
+  "season": 2026,
+  "week": 9,
+  "generated_at": "2026-11-06T08:52:50-05:00",
+  "recommendation": "CHI",
+  "largest_vegas_favorite": {
+    "team": "SEA",
+    "raw_vegas_prob": 0.787,
+    "note": "Largest raw Vegas favorite among teams not yet used in this pool (-455 ML vs ARI, ~79% no-vig, though the line has since collapsed after Darnold was ruled out). Never the recommendation by policy, and it is also trap-flagged. Bigger favorites KC (~82%) and SF (~80%) are already used here, so the policy targets SEA."
+  },
+  "status_note": "Eliminated from the main prize (2 mistakes: Week 2 TB, Week 7 NYJ). Playing for fewest mistakes, so no opportunity-cost logic: the recommendation is the highest Arbiter probability among non-excluded, unused teams.",
+  "process_note": "Byes: PIT, TEN. JAX@BAL (Thursday) already final. Shortlist of 14 got the full Advocate/Skeptic/Arbiter debate, including used KC, SF, DET and CIN. The Skeptic caught that SEA's Darnold is OUT (Lock starts), which earned SEA the week's only trap flag under the L19 template. Lessons applied: L19 (SEA trap), L18 (HOU, DAL, NO capped), L7 (BUF, NO, NYG opponent-QB-out profile), L8 (BUF's LT Dawkins out, TB's LT Wirfs out), L16/L21 (DEN record far ahead of efficiency). Weather: no reliable 2026 forecasts at run time.",
+  "board": [
+    {
+      "team": "KC",
+      "opponent": "NYJ",
+      "home_away": "home",
+      "win_prob": 0.79,
+      "summary": "The Advocate wins clearly: KC is efficient (+64.3 yds/g, +1.0 TO/g), and Mahomes, Kelce and Rice all practiced fully, so this isn't merely an opponent-is-a-mess case. Trimmed slightly below market only because 80%+ predictions have run overconfident. Used in this pool; graded for other pools.",
+      "positives": [
+        "5-2, +64.3 yds/g, +1.0 TO/g; home after 2 straight road games",
+        "Mahomes, Kelce, Rice full practice Thursday",
+        "NYJ 2-6; WR Garrett Wilson in concussion protocol"
+      ],
+      "negatives": [
+        "Total rose 43.5 to 46.5 (shootout signal); Geno healthy, NYJ scored 33 last week",
+        "DL Peter Woods missed both days"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "KC has won most recent meetings; Mahomes is unbeaten vs NYJ as a starter.",
+      "venue_history": "NYJ rarely wins at Arrowhead.",
+      "rest_prep": "Home after back-to-back road games, normal rest."
+    },
+    {
+      "team": "SF",
+      "opponent": "LV",
+      "home_away": "home",
+      "win_prob": 0.75,
+      "summary": "SF's efficiency edge and its bye favor the Advocate, but losing both starting WRs (Evans, Deebo), plus a limited McCaffrey and Bosa, against a LV team that has scored 38 twice justifies a moderate haircut. Used in this pool; graded for other pools.",
+      "positives": [
+        "6-1, +72.4 yds/g; off a bye",
+        "LV -39.0 yds/g, on its 2nd straight road game"
+      ],
+      "negatives": [
+        "WRs Mike Evans and Deebo Samuel OUT; McCaffrey and Bosa limited",
+        "Cousins healthy; LV scored 38 in back-to-back games"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series; SF won the recent meetings.",
+      "venue_history": "LV's 2nd straight road game, flying back west after NYJ.",
+      "rest_prep": "SF off a Week 8 bye. LV on its 2nd consecutive road game."
+    },
+    {
+      "team": "DET",
+      "opponent": "MIA",
+      "home_away": "away",
+      "win_prob": 0.69,
+      "summary": "MIA is genuinely bad, so DET's edge is concrete. But DET's modest +21.3 yds/g, its banged-up front seven and center, and a line drop from 8.5 to 7 make 0.73 rich for a road favorite. Used in this pool; graded for other pools.",
+      "positives": [
+        "5-2, +21.3 yds/g; beat MIN 19-15",
+        "MIA 1-6, -46.6 yds/g"
+      ],
+      "negatives": [
+        "LB Jack Campbell and EDGE Wonnum missed both days; C Mays out; St. Brown limited",
+        "Line dropped 8.5 to 7; Willis full practice"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series with no strong trend.",
+      "venue_history": "Hard Rock Stadium; DET has played well on the road under Campbell.",
+      "rest_prep": "Normal rest; road game after a home win."
+    },
+    {
+      "team": "CHI",
+      "opponent": "TB",
+      "home_away": "home",
+      "win_prob": 0.69,
+      "summary": "CHI's +81.2 yds/g and TB LT Wirfs' absence against CHI's pass rush (L8) are the strongest points in the debate. The short week after an emotional MNF win, CHI's -0.62 TO/g, and a run-heavy TB with Mayfield healthy keep it slightly below market. The highest number among non-excluded, unused teams.",
+      "positives": [
+        "6-2, +81.2 yds/g; won 34-17 at SEA",
+        "TB LT Tristan Wirfs (toe) missed Thursday practice vs CHI's pass rush (L8)",
+        "TB on its 2nd straight road game, cold night game"
+      ],
+      "negatives": [
+        "6-day short week after an emotional MNF win",
+        "-0.62 TO/g; DL Jarrett and RB Monangai on the report",
+        "TB run-heavy with Mayfield back; beat ATL 16-0 with 324 rush yds"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Soldier Field, Sunday night in November: cold, often windy; specifics not confirmed.",
+      "head_to_head": "Infrequent series; TB has won most recent meetings.",
+      "venue_history": "TB's 2nd straight road game; cold-weather night game for a warm-weather team.",
+      "rest_prep": "CHI on a 6-day short week (MNF in Week 8), at home. TB on normal rest; 2nd consecutive road game."
+    },
+    {
+      "team": "SEA",
+      "opponent": "ARI",
+      "home_away": "home",
+      "win_prob": 0.64,
+      "summary": "The Skeptic wins decisively. Darnold is confirmed OUT, and backup Lock is himself limited with a throwing-elbow issue; LT Cross is likely out again (L8). Add a short week after a loss and a feisty division opponent with two recent upsets (L11). The moved line has only partly priced it. Trap-flagged and the largest unused Vegas favorite, so excluded twice.",
+      "positives": [
+        "+81.8 yds/g",
+        "ARI 3-5, -10.0 yds/g; 2nd straight road game; new starter Minshew"
+      ],
+      "negatives": [
+        "QB Sam Darnold OUT (quad, cracked rib): Drew Lock starts, himself limited (elbow)",
+        "LT Charles Cross (high ankle) no practice; DT L. Williams and WR Shaheed missed both days",
+        "Line collapsed from -12.5 to -8.5/-10.5; total fell ~5",
+        "6-day short week after an MNF loss; ARI has upset LA and DAL"
+      ],
+      "trap_flags": [
+        "Own starting QB confirmed OUT + adverse line move through a key number (L19 template): Darnold out, Lock (limited, elbow) starts, and the line collapsed from -12.5/-11.5 to -8.5 at some books, through 10, with LT Cross also likely out. It looks like a safe home favorite but carries the one trap profile that has been validated."
+      ],
+      "is_largest_vegas_favorite": true,
+      "used_in_this_pool": false,
+      "weather": "Lumen Field in November: rain is common; specifics not confirmed.",
+      "head_to_head": "Division series that SEA has generally controlled at home, though ARI has won recent visits. Lock vs Minshew is a backup-vs-backup matchup.",
+      "venue_history": "ARI's 2nd straight road game; Lumen Field crowd noise is a real factor for a new starting QB.",
+      "rest_prep": "SEA on a 6-day short week after Monday night. ARI on normal rest; 2nd consecutive road game."
+    },
+    {
+      "team": "LA",
+      "opponent": "WAS",
+      "home_away": "away",
+      "win_prob": 0.62,
+      "summary": "LA's +83.5 yds/g and Stafford's full practice give the Advocate substance, but WAS (+1.0 TO/g, healthy Daniels, 27-10 over PHI) is legitimate. With a cross-country 1pm kickoff and secondary/EDGE questions, a modest trim.",
+      "positives": [
+        "4-4, +83.5 yds/g; beat LAC 24-9",
+        "Stafford full practice (elbow), graded as playing"
+      ],
+      "negatives": [
+        "Stafford's throwing elbow iced; Garrett limited; McDuffie and Parkinson missed Wednesday",
+        "Cross-country 1pm ET kickoff",
+        "WAS +1.0 TO/g; Daniels full practice; WAS beat PHI 27-10"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent series; LA has won recent meetings.",
+      "venue_history": "LA travels cross-country for a 1pm ET kickoff.",
+      "rest_prep": "LA on normal rest; cross-country trip to an early kickoff. WAS home after a home win."
+    },
+    {
+      "team": "HOU",
+      "opponent": "LAC",
+      "home_away": "away",
+      "win_prob": 0.57,
+      "summary": "The L18 cap governs: HOU is a 2-5 road favorite with a negative own yards diff. LAC's 0-7 and last-in-EPA status is real, but the case is mostly about the opponent (L4), and HOU is missing its RB and safeties. An independent model at 58% backs the cap.",
+      "positives": [
+        "Off a bye",
+        "LAC 0-7, -36.4 yds/g, -0.86 TO/g; Herbert 10 INT"
+      ],
+      "negatives": [
+        "2-5 with -3.7 yds/g (L18)",
+        "RB Montgomery and S Blankenship missed both days; S Pitre and OT Fisher questionable",
+        "Model 58%; HOU 2-5 ATS"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent AFC series with no strong trend.",
+      "venue_history": "SoFi Stadium; LAC has no real home-field edge.",
+      "rest_prep": "HOU off a Week 8 bye. LAC on normal rest after a road loss."
+    },
+    {
+      "team": "DAL",
+      "opponent": "IND",
+      "home_away": "away",
+      "win_prob": 0.56,
+      "summary": "L18 applies (3-5, -43.9 yds/g), and DAL's league-worst 3rd-down and run defense faces a healthy Jonathan Taylor. The line move was driven by IND front-office chaos (L4 noise). IND's poor efficiency keeps it from falling further.",
+      "positives": [
+        "IND 2-6, -52.8 yds/g, -1.38 TO/g; lost 42-7 at JAX; GM fired"
+      ],
+      "negatives": [
+        "3-5, -43.9 yds/g (L18); blew a 14-pt 4th-quarter lead to ARI",
+        "Worst in the NFL on 3rd down and rush yds allowed vs a full-go Jonathan Taylor",
+        "TE Ferguson out; Pickens, S Downs limited; line move was opponent noise"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Lucas Oil Stadium (roof); DAL has struggled on the road this season.",
+      "rest_prep": "DAL on normal rest; road game after a home loss. IND home after a road loss."
+    },
+    {
+      "team": "NYG",
+      "opponent": "PHI",
+      "home_away": "away",
+      "win_prob": 0.56,
+      "summary": "PHI's -102.9 yds/g and first-time starter Joe Milton are concrete (L4 mostly satisfied), but the L7 profile applies. NYG's +33.4 overstates its form under McCarthy, Nabers and Skattebo are out, and it's a low-total division road game.",
+      "positives": [
+        "4-2-1, +33.4 yds/g; off a bye",
+        "PHI 2-6, -102.9 yds/g; Joe Milton III first start",
+        "84% of ML money on NYG"
+      ],
+      "negatives": [
+        "L7 profile (opponent QB situation)",
+        "McCarthy era vs early-season Dart numbers; Nabers and Skattebo out; LT Thomas limited",
+        "Division road game; 40.5 total"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Division series; PHI has dominated recent home meetings, but with Hurts out that history means less.",
+      "venue_history": "Lincoln Financial Field is a tough road venue; NYG off a bye.",
+      "rest_prep": "NYG off a Week 8 bye. PHI on normal rest after a road loss."
+    },
+    {
+      "team": "BUF",
+      "opponent": "MIN",
+      "home_away": "away",
+      "win_prob": 0.55,
+      "summary": "The textbook L7 profile: a favorite priced up mainly on the opponent's QB absence (2-4). BUF missing LT Dawkins on the road in a loud dome is a strong L8 point, and MIN is 6-1 with +1.0 TO/g. Close to a coin flip.",
+      "positives": [
+        "6-1, +42.0 yds/g; routed BAL 36-10",
+        "MIN QB Kyler Murray OUT, so Carson Wentz starts"
+      ],
+      "negatives": [
+        "L7 profile (2-4)",
+        "LT Dion Dawkins missed Thursday; Palmer and Ty Johnson out; DJ Moore and Kincaid limited",
+        "MIN 6-1, +1.0 TO/g at home; spread only -2.5"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series; high-scoring recent meetings.",
+      "venue_history": "U.S. Bank Stadium is one of the loudest domes, a factor with BUF's LT Dawkins out.",
+      "rest_prep": "BUF on 8 days rest (Sunday to Monday night). MIN home on normal rest."
+    },
+    {
+      "team": "CIN",
+      "opponent": "ATL",
+      "home_away": "away",
+      "win_prob": 0.55,
+      "summary": "At a neutral site, CIN's thin +7.7 yds/g edge and a defense that allowed 36 to TEN support the Skeptic (L21). Penix's rain-game INTs look like an outlier, making this a get-right spot for ATL. Burrow's ceiling keeps CIN a modest favorite. Used in this pool; graded for other pools.",
+      "positives": [
+        "5-2; Burrow 462 yds and 5 TD last week",
+        "ATL 3-5, -18.5 yds/g; shut out at TB"
+      ],
+      "negatives": [
+        "Allowed 36 to 1-7 TEN; Burrow 3 INT",
+        "S Dugger and DT J. Allen missed both days; S Battle limited",
+        "Neutral site at 3 points; ATL get-right spot"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Madrid (Bernabéu, retractable roof): mild November conditions; specifics not confirmed.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Neutral site in Madrid; both teams travel transatlantic.",
+      "rest_prep": "Both teams travel to Madrid (neutral)."
+    },
+    {
+      "team": "NE",
+      "opponent": "GB",
+      "home_away": "home",
+      "win_prob": 0.53,
+      "summary": "The Skeptic wins: NE's top WR, TE and RB all missed both practice days, gutting the offense behind its +58.9 yds/g. NE's -0.88 TO/g and the struggle with 1-6 MIA, against a GB team on 10 days rest with Parsons likely back, make this near a toss-up.",
+      "positives": [
+        "5-3, +58.9 yds/g; won at MIA; Maye full practice"
+      ],
+      "negatives": [
+        "WR A.J. Brown, TE Hunter Henry, RB Henderson missed both days",
+        "-0.88 TO/g; trailed 1-6 MIA 13-3 at half",
+        "GB 10 days rest; Parsons trending toward playing"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "GB arrives with 10 days rest after TNF.",
+      "rest_prep": "NE home after 2 straight road games, normal rest. GB on 10 days rest after TNF."
+    },
+    {
+      "team": "CAR",
+      "opponent": "DEN",
+      "home_away": "home",
+      "win_prob": 0.53,
+      "summary": "Single-pass: the mirror of DEN. The better yardage team at home vs a DEN whose record outruns its efficiency.",
+      "positives": [
+        "+14.6 yds/g vs DEN -81.2",
+        "DEN secondary depleted; Young full practice"
+      ],
+      "negatives": [
+        "OLB Phillips, CB Lee, G Lewis out"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Bank of America Stadium; no notable trend found.",
+      "rest_prep": "Home after a road loss, normal rest."
+    },
+    {
+      "team": "NO",
+      "opponent": "CLE",
+      "home_away": "home",
+      "win_prob": 0.5,
+      "summary": "Both L18 (2-5, -58.1 yds/g) and L7 (Sanders isn't a big drop from Watson) apply against a 5-3 CLE with a healthy defense. NO's bye and CLE's 3rd straight road game keep it a coin flip.",
+      "positives": [
+        "Off a bye",
+        "CLE's Watson in concussion protocol, so Shedeur Sanders starts; CLE on its 3rd straight road game"
+      ],
+      "negatives": [
+        "2-5, -58.1 yds/g (L18)",
+        "L7 profile; CLE defense healthy (Verse, E. Jenkins full)",
+        "Kamara and WR Tyson limited"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "CLE is on its 3rd straight road game; Caesars Superdome.",
+      "rest_prep": "NO off a Week 8 bye. CLE on its 3rd consecutive road game."
+    },
+    {
+      "team": "CLE",
+      "opponent": "NO",
+      "home_away": "away",
+      "win_prob": 0.5,
+      "summary": "Single-pass: the mirror of NO. A healthy defense, but a backup QB on its 3rd straight road game.",
+      "positives": [
+        "5-3; healthy defense; NO 2-5, -58.1 yds/g"
+      ],
+      "negatives": [
+        "Shedeur Sanders starting; 3rd straight road game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "CLE is on its 3rd straight road game; Caesars Superdome.",
+      "rest_prep": "3rd consecutive road game."
+    },
+    {
+      "team": "DEN",
+      "opponent": "CAR",
+      "home_away": "away",
+      "win_prob": 0.47,
+      "summary": "The L16 cap and then some: DEN's -81.2 yds/g is far worse than CAR's +14.6, and its 6-2 record runs well ahead of its efficiency (L21), on the road with two secondary starters out. CAR is a slight favorite on the merits.",
+      "positives": [
+        "6-2; beat KC 28-24",
+        "CAR missing OLB Phillips, CB Lee, G Lewis; line moved 2.5 to 3 toward DEN"
+      ],
+      "negatives": [
+        "-81.2 yds/g vs CAR +14.6 (L16/L21)",
+        "S B. Jones and CB Abrams-Draine missed both days; S Hufanga limited",
+        "Bryce Young full practice"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Bank of America Stadium; no notable trend found.",
+      "rest_prep": "DEN on normal rest; road game after a home win."
+    },
+    {
+      "team": "GB",
+      "opponent": "NE",
+      "home_away": "away",
+      "win_prob": 0.47,
+      "summary": "Single-pass: the mirror of NE. Rested, facing a gutted NE offense.",
+      "positives": [
+        "10 days rest; NE skill players out; +0.5 TO/g"
+      ],
+      "negatives": [
+        "Road game; Parsons not yet confirmed"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "GB arrives with 10 days rest after TNF.",
+      "rest_prep": "10 days rest after TNF."
+    },
+    {
+      "team": "MIN",
+      "opponent": "BUF",
+      "home_away": "home",
+      "win_prob": 0.45,
+      "summary": "Single-pass: the mirror of BUF. Wentz at home vs a BUF team missing its LT.",
+      "positives": [
+        "6-1, +1.0 TO/g; BUF LT Dawkins out",
+        "Loud dome on Monday night"
+      ],
+      "negatives": [
+        "Murray out, Wentz starts"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series; high-scoring recent meetings.",
+      "venue_history": "U.S. Bank Stadium is one of the loudest domes, a factor with BUF's LT Dawkins out.",
+      "rest_prep": "Home, Monday night, normal rest."
+    },
+    {
+      "team": "ATL",
+      "opponent": "CIN",
+      "home_away": "home",
+      "win_prob": 0.45,
+      "summary": "Single-pass: the mirror of CIN. A get-right spot vs a leaky CIN defense.",
+      "positives": [
+        "CIN allowed 36 to TEN; CIN safeties banged up"
+      ],
+      "negatives": [
+        "Shut out at TB; -18.5 yds/g; WR Branch out"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Madrid (Bernabéu, retractable roof): mild November conditions; specifics not confirmed.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Neutral site in Madrid; both teams travel transatlantic.",
+      "rest_prep": "Travel to Madrid (neutral)."
+    },
+    {
+      "team": "PHI",
+      "opponent": "NYG",
+      "home_away": "home",
+      "win_prob": 0.44,
+      "summary": "Single-pass: the mirror of NYG. First start for Joe Milton.",
+      "positives": [
+        "NYG Nabers and Skattebo out; division home game"
+      ],
+      "negatives": [
+        "-102.9 yds/g; Milton's first start; Hurts out"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Division series; PHI has dominated recent home meetings, but with Hurts out that history means less.",
+      "venue_history": "Lincoln Financial Field is a tough road venue; NYG off a bye.",
+      "rest_prep": "Home, normal rest."
+    },
+    {
+      "team": "IND",
+      "opponent": "DAL",
+      "home_away": "home",
+      "win_prob": 0.44,
+      "summary": "Single-pass: the mirror of DAL. Taylor vs the league's worst run defense.",
+      "positives": [
+        "Taylor full practice vs DAL's worst-in-NFL run defense"
+      ],
+      "negatives": [
+        "-52.8 yds/g, -1.38 TO/g; GM fired; lost 42-7"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Lucas Oil Stadium (roof); DAL has struggled on the road this season.",
+      "rest_prep": "Home after a road loss."
+    },
+    {
+      "team": "LAC",
+      "opponent": "HOU",
+      "home_away": "home",
+      "win_prob": 0.43,
+      "summary": "Single-pass: the mirror of HOU. Winless, but HOU's own form is shaky.",
+      "positives": [
+        "HOU 2-5 with negative yards diff; HOU RB and safeties out"
+      ],
+      "negatives": [
+        "0-7, last in EPA; Herbert 10 INT"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent AFC series with no strong trend.",
+      "venue_history": "SoFi Stadium; LAC has no real home-field edge.",
+      "rest_prep": "Home after a road loss."
+    },
+    {
+      "team": "WAS",
+      "opponent": "LA",
+      "home_away": "home",
+      "win_prob": 0.38,
+      "summary": "Single-pass: the mirror of LA. Healthy Daniels and +1.0 TO/g vs a cross-country LA.",
+      "positives": [
+        "Daniels full practice; +1.0 TO/g; LA early cross-country kickoff"
+      ],
+      "negatives": [
+        "2-4-1, -14.7 yds/g; McLaurin IR"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent series; LA has won recent meetings.",
+      "venue_history": "LA travels cross-country for a 1pm ET kickoff.",
+      "rest_prep": "Home after a home win."
+    },
+    {
+      "team": "ARI",
+      "opponent": "SEA",
+      "home_away": "away",
+      "win_prob": 0.36,
+      "summary": "Single-pass: the mirror of SEA's trap. Minshew vs a SEA team down to Lock and missing its LT.",
+      "positives": [
+        "SEA QB Darnold out, Lock limited; SEA LT Cross likely out",
+        "Upset wins at LA and DAL"
+      ],
+      "negatives": [
+        "3-5, -10.0 yds/g; 2nd straight road game; Love on IR"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Lumen Field in November: rain is common; specifics not confirmed.",
+      "head_to_head": "Division series that SEA has generally controlled at home, though ARI has won recent visits. Lock vs Minshew is a backup-vs-backup matchup.",
+      "venue_history": "ARI's 2nd straight road game; Lumen Field crowd noise is a real factor for a new starting QB.",
+      "rest_prep": "2nd consecutive road game."
+    },
+    {
+      "team": "MIA",
+      "opponent": "DET",
+      "home_away": "home",
+      "win_prob": 0.31,
+      "summary": "Single-pass: the mirror of DET. DET's defense banged up, but MIA is outclassed.",
+      "positives": [
+        "DET LB Campbell and EDGE Wonnum out; line dropped to 7"
+      ],
+      "negatives": [
+        "1-6, -46.6 yds/g"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series with no strong trend.",
+      "venue_history": "Hard Rock Stadium; DET has played well on the road under Campbell.",
+      "rest_prep": "Home after a home loss."
+    },
+    {
+      "team": "TB",
+      "opponent": "CHI",
+      "home_away": "away",
+      "win_prob": 0.31,
+      "summary": "Single-pass: the mirror of CHI. Run-heavy and Mayfield healthy, but LT Wirfs is out. Used in this pool.",
+      "positives": [
+        "Mayfield back; CHI on a short week"
+      ],
+      "negatives": [
+        "LT Wirfs out vs CHI's pass rush; cold night road game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Soldier Field, Sunday night in November: cold, often windy; specifics not confirmed.",
+      "head_to_head": "Infrequent series; TB has won most recent meetings.",
+      "venue_history": "TB's 2nd straight road game; cold-weather night game for a warm-weather team.",
+      "rest_prep": "2nd consecutive road game."
+    },
+    {
+      "team": "LV",
+      "opponent": "SF",
+      "home_away": "away",
+      "win_prob": 0.25,
+      "summary": "Single-pass: the mirror of SF. Scoring well, but outclassed.",
+      "positives": [
+        "SF without Evans and Deebo; McCaffrey limited"
+      ],
+      "negatives": [
+        "-39.0 yds/g; 2nd straight road game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "Infrequent interconference series; SF won the recent meetings.",
+      "venue_history": "LV's 2nd straight road game, flying back west after NYJ.",
+      "rest_prep": "2nd consecutive road game."
+    },
+    {
+      "team": "NYJ",
+      "opponent": "KC",
+      "home_away": "away",
+      "win_prob": 0.21,
+      "summary": "Single-pass: the mirror of KC. Used in this pool.",
+      "positives": [
+        "Geno healthy; scored 33 last week"
+      ],
+      "negatives": [
+        "2-6; WR Garrett Wilson concussion protocol"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "No reliable 2026 forecast found as of Fri Nov 6; check Sunday morning.",
+      "head_to_head": "KC has won most recent meetings; Mahomes is unbeaten vs NYJ as a starter.",
+      "venue_history": "NYJ rarely wins at Arrowhead.",
+      "rest_prep": "Road game after a home loss."
+    },
+    {
+      "team": "JAX",
+      "opponent": "BAL",
+      "home_away": "away",
+      "win_prob": null,
+      "summary": "Thursday night game already final before this analysis (JAX won 33-10). Not pickable. Used in this pool.",
+      "positives": [],
+      "negatives": [],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": null,
+      "head_to_head": null,
+      "venue_history": null,
+      "rest_prep": "Played Thursday Nov 5."
+    },
+    {
+      "team": "BAL",
+      "opponent": "JAX",
+      "home_away": "home",
+      "win_prob": null,
+      "summary": "Thursday night game already final before this analysis (JAX won 33-10). Not pickable.",
+      "positives": [],
+      "negatives": [],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": null,
+      "venue_history": null,
+      "rest_prep": "Played Thursday Nov 5."
+    }
+  ]
+}

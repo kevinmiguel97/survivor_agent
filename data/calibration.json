@@ -3201,36 +3201,435 @@
           "trap_flags": []
         }
       ]
+    },
+    {
+      "week": 9,
+      "reviewed_at": "2026-11-13T18:28:38-05:00",
+      "board_source": "data/history/week_analysis_2026_wk09.json",
+      "games_final_count": 15,
+      "games_pending_count": 0,
+      "recommendation": "CHI",
+      "recommendation_result": "win",
+      "largest_vegas_favorite": {
+        "team": "SEA",
+        "raw_vegas_prob": 0.787,
+        "actual_result": "win"
+      },
+      "trap_flags_grading": [
+        {
+          "team": "SEA",
+          "flags": [
+            "Own starting QB confirmed OUT + adverse line move through a key number (L19 template): Darnold out, Lock (limited, elbow) starts, and the line collapsed from -12.5/-11.5 to -8.5 at some books, through 10, with LT Cross also likely out. It looks like a safe home favorite but carries the one trap profile that has been validated."
+          ],
+          "actual_result": "win",
+          "validated": false
+        }
+      ],
+      "no_lazy_favorite_policy_outcome": "no_cost",
+      "brier_score": 0.1687,
+      "teams_graded": 28,
+      "bucket_calibration": [
+        {
+          "bucket": "<50%",
+          "predicted_avg": 0.382,
+          "actual_win_rate": 0.154,
+          "n": 13
+        },
+        {
+          "bucket": "50-59%",
+          "predicted_avg": 0.539,
+          "actual_win_rate": 0.667,
+          "n": 9
+        },
+        {
+          "bucket": "60-69%",
+          "predicted_avg": 0.66,
+          "actual_win_rate": 1.0,
+          "n": 4
+        },
+        {
+          "bucket": "70-79%",
+          "predicted_avg": 0.77,
+          "actual_win_rate": 1.0,
+          "n": 2
+        },
+        {
+          "bucket": "80-89%",
+          "predicted_avg": null,
+          "actual_win_rate": null,
+          "n": 0
+        },
+        {
+          "bucket": "90-100%",
+          "predicted_avg": null,
+          "actual_win_rate": null,
+          "n": 0
+        }
+      ],
+      "team_results": [
+        {
+          "team": "KC",
+          "opponent": "NYJ",
+          "predicted_win_prob": 0.79,
+          "actual_result": "win",
+          "brier_component": 0.0441,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "SF",
+          "opponent": "LV",
+          "predicted_win_prob": 0.75,
+          "actual_result": "win",
+          "brier_component": 0.0625,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DET",
+          "opponent": "MIA",
+          "predicted_win_prob": 0.69,
+          "actual_result": "win",
+          "brier_component": 0.0961,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CHI",
+          "opponent": "TB",
+          "predicted_win_prob": 0.69,
+          "actual_result": "win",
+          "brier_component": 0.0961,
+          "recap_tier": "deep",
+          "recap": "Our pick survived 27-24 on Cairo Santos' 38-yd FG as time expired. Caleb Williams threw 4 INTs and CHI committed 5 turnovers, but Jaylon Johnson's ~70-yd pick-six made it 24-13. TB tied it 24-24 with 2:51 left on a Mayfield 2-pt run and never got the ball back. CHI improves to 7-2 heading into its bye; the efficiency edge carried a sloppy game.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "SEA",
+          "opponent": "ARI",
+          "predicted_win_prob": 0.64,
+          "actual_result": "win",
+          "brier_component": 0.1296,
+          "recap_tier": "deep",
+          "recap": "Trap flag false alarm, and the largest unused favorite won comfortably. SEA beat ARI 17-3 with backup Drew Lock (19/28, 175 yds, 1 TD), who barely threw in practice because of his elbow. SEA's defense held ARI to 198 total yards. An experienced veteran backup at home against a weak, newly installed opposing QB (Minshew) was not a trap, even with the line collapse.",
+          "is_largest_vegas_favorite": true,
+          "trap_flags": [
+            "Own starting QB confirmed OUT + adverse line move through a key number (L19 template): Darnold out, Lock (limited, elbow) starts, and the line collapsed from -12.5/-11.5 to -8.5 at some books, through 10, with LT Cross also likely out. It looks like a safe home favorite but carries the one trap profile that has been validated."
+          ]
+        },
+        {
+          "team": "LA",
+          "opponent": "WAS",
+          "predicted_win_prob": 0.62,
+          "actual_result": "win",
+          "brier_component": 0.1444,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "HOU",
+          "opponent": "LAC",
+          "predicted_win_prob": 0.57,
+          "actual_result": "win",
+          "brier_component": 0.1849,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DAL",
+          "opponent": "IND",
+          "predicted_win_prob": 0.56,
+          "actual_result": "win",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NYG",
+          "opponent": "PHI",
+          "predicted_win_prob": 0.56,
+          "actual_result": "win",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BUF",
+          "opponent": "MIN",
+          "predicted_win_prob": 0.55,
+          "actual_result": "win",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CIN",
+          "opponent": "ATL",
+          "predicted_win_prob": 0.55,
+          "actual_result": "win",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NE",
+          "opponent": "GB",
+          "predicted_win_prob": 0.53,
+          "actual_result": "loss",
+          "brier_component": 0.2809,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CAR",
+          "opponent": "DEN",
+          "predicted_win_prob": 0.53,
+          "actual_result": "loss",
+          "brier_component": 0.2809,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NO",
+          "opponent": "CLE",
+          "predicted_win_prob": 0.5,
+          "actual_result": "win",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CLE",
+          "opponent": "NO",
+          "predicted_win_prob": 0.5,
+          "actual_result": "loss",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DEN",
+          "opponent": "CAR",
+          "predicted_win_prob": 0.47,
+          "actual_result": "win",
+          "brier_component": 0.2809,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "GB",
+          "opponent": "NE",
+          "predicted_win_prob": 0.47,
+          "actual_result": "win",
+          "brier_component": 0.2809,
+          "recap_tier": "deep",
+          "recap": "GB (0.47) routed NE 45-27 at Gillette. Love threw for 372 yds and 3 TD, ran for another, and GB scored 21 points off 4 NE turnovers (Maye made 3 first-half giveaways). With A.J. Brown, Hunter Henry and Henderson all out, NE's offense couldn't keep pace. The Skeptic was right, and the Arbiter's 0.53 for NE was still too high.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIN",
+          "opponent": "BUF",
+          "predicted_win_prob": 0.45,
+          "actual_result": "loss",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ATL",
+          "opponent": "CIN",
+          "predicted_win_prob": 0.45,
+          "actual_result": "loss",
+          "brier_component": 0.2025,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "PHI",
+          "opponent": "NYG",
+          "predicted_win_prob": 0.44,
+          "actual_result": "loss",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "IND",
+          "opponent": "DAL",
+          "predicted_win_prob": 0.44,
+          "actual_result": "loss",
+          "brier_component": 0.1936,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LAC",
+          "opponent": "HOU",
+          "predicted_win_prob": 0.43,
+          "actual_result": "loss",
+          "brier_component": 0.1849,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "WAS",
+          "opponent": "LA",
+          "predicted_win_prob": 0.38,
+          "actual_result": "loss",
+          "brier_component": 0.1444,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ARI",
+          "opponent": "SEA",
+          "predicted_win_prob": 0.36,
+          "actual_result": "loss",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIA",
+          "opponent": "DET",
+          "predicted_win_prob": 0.31,
+          "actual_result": "loss",
+          "brier_component": 0.0961,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "TB",
+          "opponent": "CHI",
+          "predicted_win_prob": 0.31,
+          "actual_result": "loss",
+          "brier_component": 0.0961,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LV",
+          "opponent": "SF",
+          "predicted_win_prob": 0.25,
+          "actual_result": "loss",
+          "brier_component": 0.0625,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NYJ",
+          "opponent": "KC",
+          "predicted_win_prob": 0.21,
+          "actual_result": "loss",
+          "brier_component": 0.0441,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "JAX",
+          "opponent": "BAL",
+          "predicted_win_prob": null,
+          "actual_result": "win",
+          "brier_component": null,
+          "recap_tier": "outcome_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BAL",
+          "opponent": "JAX",
+          "predicted_win_prob": null,
+          "actual_result": "loss",
+          "brier_component": null,
+          "recap_tier": "outcome_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        }
+      ]
     }
   ],
   "season_summary": {
-    "weeks_reviewed": 8,
-    "total_teams_graded": 224,
-    "running_brier_score": 0.2249,
+    "weeks_reviewed": 9,
+    "total_teams_graded": 252,
+    "running_brier_score": 0.2186,
     "running_bucket_calibration": [
       {
         "bucket": "<50%",
         "predicted_avg": 0.381,
-        "actual_win_rate": 0.33,
-        "n": 109
+        "actual_win_rate": 0.311,
+        "n": 122
       },
       {
         "bucket": "50-59%",
-        "predicted_avg": 0.545,
-        "actual_win_rate": 0.627,
-        "n": 67
+        "predicted_avg": 0.544,
+        "actual_win_rate": 0.632,
+        "n": 76
       },
       {
         "bucket": "60-69%",
-        "predicted_avg": 0.64,
-        "actual_win_rate": 0.68,
-        "n": 25
+        "predicted_avg": 0.643,
+        "actual_win_rate": 0.724,
+        "n": 29
       },
       {
         "bucket": "70-79%",
-        "predicted_avg": 0.736,
-        "actual_win_rate": 0.75,
-        "n": 16
+        "predicted_avg": 0.739,
+        "actual_win_rate": 0.778,
+        "n": 18
       },
       {
         "bucket": "80-89%",
@@ -3246,13 +3645,13 @@
       }
     ],
     "no_lazy_favorite_policy_record": {
-      "no_cost": 5,
+      "no_cost": 6,
       "cost_a_pick": 1,
       "saved_a_pick": 2
     },
     "trap_flag_policy_record": {
       "validated": 4,
-      "false_alarm": 7
+      "false_alarm": 8
     }
   },
   "lessons_learned": [
@@ -3402,6 +3801,20 @@
       "added_at": "2026-11-06T08:42:55-05:00",
       "criteria_area": "vegas_favorite_bias",
       "lesson": "The largest raw-ML favorite is now 5-3 this season (62.5% vs ~81% implied), and Week 8's CIN (the user's chosen pick) only survived 43-36 in OT against 1-6 TEN after trailing late. Its 4-2 record ran ahead of a -2.0 yds/g efficiency, exactly the L2/L14 flag. The exclusion policy is working as intended. Even when the largest favorite wins, a record-ahead-of-efficiency favorite should be treated as materially riskier than its moneyline, and a lower-priced team with genuinely better efficiency (NE, +60.6 yds/g) is the steadier pick."
+    },
+    {
+      "id": "L22",
+      "added_week": 9,
+      "added_at": "2026-11-13T18:28:38-05:00",
+      "criteria_area": "trap_flag_criteria",
+      "lesson": "The L19 trap template (own starting QB confirmed OUT plus an adverse line move through a key number) went 0-for-1 in Week 9 and is now 1-1 overall. SEA, starting veteran backup Drew Lock at HOME against a weak ARI offense led by a just-installed Minshew, won 17-3. The validated case (BAL in Week 6) was a ROAD division favorite whose backup faced a competent opponent. Require at least one of: the favorite is on the ROAD, or the opponent has a competent, settled starting QB and offense. A home favorite's veteran backup against a weak or changing opponent QB is a real negative, not a trap."
+    },
+    {
+      "id": "L23",
+      "added_week": 9,
+      "added_at": "2026-11-13T18:28:38-05:00",
+      "criteria_area": "injury_weighting",
+      "lesson": "When a favorite's top skill players (e.g. its WR1, TE1 and RB1) ALL miss both midweek practice days, grade it as roughly an underdog, not a slight favorite. NE (Arbiter 0.53, market 0.60), without A.J. Brown, Hunter Henry and TreVeyon Henderson, lost 45-27 at home to GB, turning it over 4 times while trying to force plays. Multiple confirmed-absent offensive starters compound in a way the market under-prices; per L8, they matter more than a single absence at any position."
     }
   ]
 }

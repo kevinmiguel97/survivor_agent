@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "current_week": 9,
+  "current_week": 10,
   "status": "eliminated",
   "mistake_count": 2,
   "picks": [
@@ -73,7 +73,7 @@
       "team": "CHI",
       "opponent": "TB",
       "home_away": "home",
-      "result": "pending",
+      "result": "win",
       "win_prob_estimate": 0.69
     }
   ]
