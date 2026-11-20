@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "current_week": 10,
+  "current_week": 11,
   "status": "eliminated",
   "mistake_count": 2,
   "picks": [
@@ -75,6 +75,14 @@
       "home_away": "home",
       "result": "win",
       "win_prob_estimate": 0.69
+    },
+    {
+      "week": 10,
+      "team": "BUF",
+      "opponent": "NYJ",
+      "home_away": "away",
+      "result": "win",
+      "win_prob_estimate": 0.72
     }
   ]
 }

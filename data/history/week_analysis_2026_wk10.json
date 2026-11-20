@@ -1,0 +1,608 @@
+{
+  "season": 2026,
+  "week": 10,
+  "generated_at": "2026-11-14T19:58:59-05:00",
+  "recommendation": "BUF",
+  "largest_vegas_favorite": {
+    "team": "LA",
+    "raw_vegas_prob": 0.81,
+    "note": "Largest raw Vegas favorite among teams not yet used in this pool (-535 ML at ARI as of Saturday, ~81% no-vig; was -500). Never the recommendation by policy. The Arbiter has it at 0.67 (Nacua and Adams out, a 9.5-pt division road spread, a rookie-QB-driven price), below BUF's 0.72, so BUF would be the pick either way. JAX (~83%) is a bigger favorite but already used here."
+  },
+  "status_note": "Eliminated from the main prize (2 mistakes: Week 2 TB, Week 7 NYJ). Playing for fewest mistakes, so no opportunity-cost logic: the recommendation is the highest Arbiter probability among non-excluded, unused teams.",
+  "process_note": "SATURDAY REFRESH (Nov 14) of Friday's run: a fresh Skeptic verified final injury reports and a fresh Arbiter re-graded all 13 debated teams with updated lines and weather (Sharp Football Nov 14 + DraftKings Nov 13). Key changes: BUF up (LT Dawkins cleared), SEA up (Lock no designation), IND up (Taylor healthy, -218 confirmed), GB down 5 (Parsons, Jacobs out; Franklin doubtful), HOU down 3 (Anderson and T. Brown DNP Friday; wind/rain favor CLE), KC down 2 (Walker out). Stroud is healthy (a 'ruled out' headline was from 2025). No trap flags: no favorite meets the L19/L22 template (own QB out plus an adverse move through a key number); the Arbiter's LA and HOU suggestions are reflected in their reduced numbers. Byes: CHI, DEN, PHI, TB. WAS@NYG (Thursday) final. Used teams JAX, KC, SF, CIN, DET fully debated for other pools.",
+  "board": [
+    {
+      "team": "JAX",
+      "opponent": "TEN",
+      "home_away": "away",
+      "win_prob": 0.78,
+      "summary": "Saturday refresh: no change. JAX's efficiency edge (+28.4 yds/g, +1.12 TO/g, 10 days rest) over a 1-7 TEN missing its top WR and LG is still decisive; division road familiarity, a backdoor-prone 10.5 spread, defensive rest-outs and the 80-89% bucket's ~75% hit rate keep it below the ~0.83 market. Used in this pool; graded for other pools.",
+      "positives": [
+        "6-2, +28.4 yds/g, +1.12 TO/g; beat BAL 33-10 on TNF",
+        "TEN 1-7, -110.0 yds/g; WR Tate and G Skoronski OUT"
+      ],
+      "negatives": [
+        "S Bates, DT J. Davis, DE Green out/rested",
+        "Division game; 2nd straight road game; Cam Ward healthy"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Nashville, 1pm: 52°F, NE 5 mph, dry, sunny. No weather factor.",
+      "head_to_head": "Division series; JAX has won recent meetings.",
+      "venue_history": "Nissan Stadium; JAX's 2nd straight road game after 10 days rest.",
+      "rest_prep": "JAX on 10 days rest (TNF Week 9), 2nd consecutive road game. TEN off a Week 9 bye."
+    },
+    {
+      "team": "BUF",
+      "opponent": "NYJ",
+      "home_away": "away",
+      "win_prob": 0.72,
+      "summary": "Saturday refresh: up a point. LT Dawkins practiced FULL with no designation, resolving Friday's 'thin at both tackles' worry, which outweighs a small 30-cent line drift and RT Spencer Brown being out. NYJ's better-than-record efficiency, the division road spot and a 6-day turnaround still justify a real haircut from the ~0.78 market. Wind gusts don't count (L9). Still the highest number among non-excluded, unused teams.",
+      "positives": [
+        "7-1, +57.2 yds/g; beat MIN 23-6",
+        "LT Dion Dawkins practiced FULL Friday, no designation; TE Kincaid cleared",
+        "NYJ 2-7, -15.9 yds/g"
+      ],
+      "negatives": [
+        "RT Spencer Brown effectively out (Grable starts); OT Anderson status unconfirmed",
+        "Line drifted -425 to -395 Saturday (no key number)",
+        "NYJ 13th in net yds/play, 10th in success rate; division road game; 6-day turnaround, 2nd straight road game",
+        "Gusts to 22 mph (impact 2/5)"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "MetLife, 1pm: 48-49°F, NW 11-13 mph, gusts to 22, dry (impact 2/5). Gusts may trim the deep passing game; not a signal against either side (L9).",
+      "head_to_head": "Division series; BUF has dominated in the Allen era, though NYJ games are often closer than the spread.",
+      "venue_history": "MetLife; BUF's 2nd straight road game.",
+      "rest_prep": "BUF on a 6-day turnaround after Monday night at MIN, and on its 2nd consecutive road game. NYJ home after a road loss, normal rest."
+    },
+    {
+      "team": "LA",
+      "opponent": "ARI",
+      "home_away": "away",
+      "win_prob": 0.67,
+      "summary": "Saturday refresh: down a point. With Nacua and Adams both out and Whittington on IR, Stafford has almost no proven receivers; not a full L23 case (TE1, RB1 intact) but a real downgrade. The market kept moving toward LA mostly on ARI's rookie-QB debut (L7, already priced); division familiarity at 9.5 (L11) and October's 18-16 loss to ARI argue for a heavy haircut from ~0.81. Excluded as the largest unused Vegas favorite.",
+      "positives": [
+        "5-4, +77.6 yds/g; Stafford healthy",
+        "ARI 3-6, -19.9 yds/g; rookie Carson Beck's first start; ARI OL banged up"
+      ],
+      "negatives": [
+        "WR1 Puka Nacua OUT (IR likely), WR2 Davante Adams out (hamstring), WR Whittington IR",
+        "Division road game, 9.5 spread (L11); lost 18-16 to ARI in October",
+        "Price rests partly on ARI's rookie QB (L7); market moved to -535 anyway"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": true,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Division series that LA has largely controlled under McVay, though ARI won 18-16 at SoFi in Week 6.",
+      "venue_history": "State Farm Stadium (roof); LA's short trip; LA has a bye next week.",
+      "rest_prep": "LA on normal rest, short trip; bye next week. ARI home on normal rest."
+    },
+    {
+      "team": "KC",
+      "opponent": "ATL",
+      "home_away": "away",
+      "win_prob": 0.63,
+      "summary": "Saturday refresh: down two points. RB Kenneth Walker III is now confirmed OUT, on top of OL Moore, costing some rushing balance on the road. KC's large yards and turnover edge over ATL still supports slightly better than the ~0.60 market. Used in this pool; graded for other pools.",
+      "positives": [
+        "6-2, +76.6 yds/g, +0.75 TO/g; beat NYJ 35-12",
+        "ATL 3-6, -24.2 yds/g, -0.56 TO/g; WR Branch OUT, LB Deablo doubtful"
+      ],
+      "negatives": [
+        "RB Kenneth Walker III confirmed OUT; OL Moore OUT",
+        "Market only ~0.60 (-166); Penix healthy at home"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Mercedes-Benz Stadium (roof); ATL has struggled at home.",
+      "rest_prep": "KC on normal rest; road game after a home win."
+    },
+    {
+      "team": "SF",
+      "opponent": "DAL",
+      "home_away": "away",
+      "win_prob": 0.63,
+      "summary": "Saturday refresh: down a point for WR attrition (Evans OUT, Deebo limited); Trent Williams' questionable tag is a weak downgrade (L12). SF's +85.5 vs -12.6 yds/g gap with three DAL starters out keeps it a clear favorite; the closed roof makes the rain irrelevant. Used in this pool; graded for other pools.",
+      "positives": [
+        "7-1, +85.5 yds/g",
+        "DAL 4-5, -12.6 yds/g; TE Ferguson, RB Goodson, S Locke OUT"
+      ],
+      "negatives": [
+        "WR Mike Evans OUT; Deebo limited; LT Trent Williams questionable",
+        "Dak healthy at home; 55.5 total"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Rain likely outside (61-62%, gusts 22), but AT&T Stadium's roof is expected closed, so it's neutral.",
+      "head_to_head": "Classic rivalry; SF has won most recent meetings.",
+      "venue_history": "AT&T Stadium (roof); 55.5 total, a shootout expected.",
+      "rest_prep": "SF on normal rest; road game after a home win."
+    },
+    {
+      "team": "SEA",
+      "opponent": "LV",
+      "home_away": "away",
+      "win_prob": 0.6,
+      "summary": "Saturday refresh: up two points. Lock has no designation, removing Friday's play-or-not uncertainty, and L13 is softer against a rookie making his NFL debut on a -54.3 yds/g LV team (L22). Still a backup QB on the road, a line move driven by LV's QB news (L7), and the left side of the OL (Cross, Nelson) out against Maxx Crosby, so well below the ~0.72 market.",
+      "positives": [
+        "5-4, +83.7 yds/g; beat ARI 17-3 with Lock",
+        "Lock has NO injury designation",
+        "LV rookie Fernando Mendoza's NFL debut; LV -54.3 yds/g"
+      ],
+      "negatives": [
+        "Backup QB Lock on the road (L13), limited all week with elbow and oblique",
+        "LT Cross and LG Nelson OUT vs Maxx Crosby; DT L. Williams OUT",
+        "Line move came from LV's QB news (L7)"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent series; first meeting for both starting QBs.",
+      "venue_history": "Allegiant Stadium dome; LV rookie Fernando Mendoza's first NFL start, at home.",
+      "rest_prep": "SEA on normal rest, road game; bye next week. LV home after a road loss."
+    },
+    {
+      "team": "GB",
+      "opponent": "MIN",
+      "home_away": "home",
+      "win_prob": 0.55,
+      "summary": "Saturday refresh: the biggest negative swing on the board, down five points. GB's final report has Parsons and Jacobs OUT, Franklin doubtful, and its C and TE2 out, so GB is now nearly as depleted as MIN. Cousins is a settled veteran with deep GB familiarity, and a 41.5-total division game at -2.5/-3 is high-variance; the ~0.58 market (with 90% of public money on GB) looks slightly generous.",
+      "positives": [
+        "6-3, +26.1 yds/g, +0.89 TO/g; routed NE 45-27",
+        "MIN OUT: Murray, WR Jennings, TE Hockenson, LB Cashman, DL Ingram-Dawkins; Addison, Metellus questionable",
+        "MIN's 6-2 runs ahead of its -11.6 yds/g"
+      ],
+      "negatives": [
+        "Final report: EDGE Micah Parsons OUT, RB Josh Jacobs OUT, LB Franklin DOUBTFUL, S McKinney questionable, C Rhyan and TE Whyle OUT",
+        "MIN starts Kirk Cousins, a settled veteran with a long GB history",
+        "Division game; total down to ~41.5; 90% of ML cash on GB (public side)"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Lambeau, 1pm: 42-45°F, calm (2-3 mph), dry, sunny. No weather factor.",
+      "head_to_head": "Division rivalry; Cousins has a long record vs GB from his MIN years. MIN games have gone Under 7-1 this season.",
+      "venue_history": "Lambeau in mid-November; GB has a bye next week.",
+      "rest_prep": "GB home on normal rest; bye next week. MIN on normal rest after a Monday-night home loss (6-day turnaround)."
+    },
+    {
+      "team": "BAL",
+      "opponent": "LAC",
+      "home_away": "home",
+      "win_prob": 0.55,
+      "summary": "Saturday refresh: down a point. Under the L16/L18 cap (4-5, four-game skid, negative yards diff); Brissett's debut (3rd QB in 3 weeks) plus a new kicker add uncertainty, while Herbert is healthy (finger injury is on his non-throwing hand). LAC's poor offense and home field keep BAL slightly above even.",
+      "positives": [
+        "LAC 0-8, -53.4 yds/g, -0.88 TO/g; McConkey likely out",
+        "Home, Monday night"
+      ],
+      "negatives": [
+        "4-5 on a 4-game skid, -3.4 yds/g (L18)",
+        "Jacoby Brissett's BAL debut: 3rd QB in 3 weeks; new K Patterson",
+        "Herbert healthy (non-throwing-hand finger); BAL secondary statuses unverified"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Baltimore, Monday night: ~45°F, 3 mph, dry (single source: Sharp Football).",
+      "head_to_head": "Infrequent series; Herbert has had success vs BAL in prior meetings.",
+      "venue_history": "M&T Bank Stadium, Monday night; LAC travels cross-country.",
+      "rest_prep": "BAL home, Monday night, after a TNF loss (11 days). LAC travels cross-country for Monday night."
+    },
+    {
+      "team": "IND",
+      "opponent": "MIA",
+      "home_away": "home",
+      "win_prob": 0.54,
+      "summary": "Saturday refresh: up four points. The -218 line is confirmed (Friday's 0.50 was partly anchored to a stale -140 quote) and Jonathan Taylor practiced FULL. IND is still 2-7 with a worse yards diff than MIA and the NFL's worst passer rating, so the L16/L18 cap applies, and most of the price is McCord's debut (L7). MIA's missing C and two WRs justify a lift to 0.54, not toward ~0.66.",
+      "positives": [
+        "MIA's Kyle McCord makes his first career start; MIA C Brewer, WR Wayne OUT, WR Bell doubtful",
+        "Jonathan Taylor practiced FULL, off the report",
+        "Line confirmed at -218"
+      ],
+      "negatives": [
+        "2-7, -73.3 yds/g, worse than MIA's -46.2 (L16/L18)",
+        "NFL-worst passer rating (69.1); WR Pierce IR; OT Travis, LBs Carlies and Davis-Gaither OUT",
+        "Price mostly the opponent-QB story (L7)"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent AFC series with no strong trend.",
+      "venue_history": "Lucas Oil Stadium (roof); Kyle McCord's first NFL start, on the road.",
+      "rest_prep": "IND home after a home loss, normal rest. MIA on normal rest."
+    },
+    {
+      "team": "HOU",
+      "opponent": "CLE",
+      "home_away": "away",
+      "win_prob": 0.53,
+      "summary": "Saturday refresh: down three points. Will Anderson Jr. (DNP Friday) joins Hunter and Al-Shaair, gutting the pass rush; the OL is deteriorating (Trent Brown DNP Friday, Rutledge out, Teller questionable); MHJ and TE Jordan are out. Wind and light rain favor run-first, 3-0-as-a-home-dog CLE, the rare L9 case where weather tilts to the underdog. Stroud is healthy and Watson is sack-prone, keeping HOU just above a coin flip, far under the ~0.67 market.",
+      "positives": [
+        "+18.2 yds/g; Stroud healthy and not on the report (5 TD vs LAC)",
+        "CLE -23.6 yds/g; Watson has the NFL's worst adjusted sack rate; RB Montgomery practiced full Friday"
+      ],
+      "negatives": [
+        "Pass rush gutted: Hunter and Al-Shaair OUT, Will Anderson Jr. DNP Friday (questionable)",
+        "OL: Trent Brown DNP Friday (questionable), Teller questionable, Rutledge OUT; WR Marvin Harrison Jr., TE Jordan OUT",
+        "Weather (12 mph wind, light rain) favors run-first CLE (L9); CLE 3-0 at home as a dog; 2nd straight road game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Cleveland, 1pm: 46-47°F, NW 12 mph easing to ~9, 33% light rain (47% at warmups), impact 3/5. Favors CLE's run-first style against a HOU front missing its edge rushers (a rare L9 tilt toward the dog).",
+      "head_to_head": "Infrequent AFC series; Stroud vs Watson is a first meeting as starters for these teams.",
+      "venue_history": "CLE has won all 3 home games this season as a slight dog; HOU's 2nd straight road game.",
+      "rest_prep": "HOU on normal rest; 2nd consecutive road game. CLE off a Week 9 road game, normal rest."
+    },
+    {
+      "team": "CAR",
+      "opponent": "NO",
+      "home_away": "away",
+      "win_prob": 0.53,
+      "summary": "Single-pass: the mirror of NO. Better yardage team vs an OL-depleted NO.",
+      "positives": [
+        "+17.8 yds/g vs NO -45.8; NO OT Fuaga and C McCoy OUT"
+      ],
+      "negatives": [
+        "LB Okereke OUT; road division game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Division series that has split in recent years.",
+      "venue_history": "Caesars Superdome; no notable trend found.",
+      "rest_prep": "Normal rest; road game."
+    },
+    {
+      "team": "CIN",
+      "opponent": "PIT",
+      "home_away": "home",
+      "win_prob": 0.52,
+      "summary": "Saturday refresh: no change. PIT has the better yards diff, comes off a bye with Rodgers healthy, and it's a division game for a CIN team back from Madrid with Dugger out. Cold but calm weather is neutral. Used in this pool; graded for other pools.",
+      "positives": [
+        "6-2, +15.5 yds/g; won 34-17 in Madrid"
+      ],
+      "negatives": [
+        "PIT 6-2, +23.5 yds/g (better), off a bye; Rodgers healthy",
+        "Back from Madrid; S Dugger OUT, WR Iosivas doubtful; division game"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Cincinnati, Sunday night: 42-43°F at kickoff falling to ~39°F, calm, dry. Cold only; kickers may lose some distance late.",
+      "head_to_head": "Division rivalry; usually close. Rodgers vs Burrow.",
+      "venue_history": "Paycor Stadium, Sunday night; CIN back from Madrid, PIT off a bye.",
+      "rest_prep": "CIN home after the Madrid trip. PIT off a Week 9 bye."
+    },
+    {
+      "team": "DET",
+      "opponent": "NE",
+      "home_away": "home",
+      "win_prob": 0.5,
+      "summary": "Saturday refresh: no change. NE has the better yards diff and no doubtful players; DET is missing its C, Kerby Joseph and DJ Reed with Goff limited. NE's -1.22 TO/g and its own absences offset that at a neutral site, so a coin flip below the public-inflated ~0.59 market. Used in this pool; graded for other pools.",
+      "positives": [
+        "6-2, +24.1 yds/g",
+        "NE -1.22 TO/g; RB Henderson, OL B. Brown, CB Davis OUT; A.J. Brown questionable"
+      ],
+      "negatives": [
+        "NE +42.0 yds/g, better than DET",
+        "Goff (chest) limited; S Joseph, C Mays, CB Reed OUT",
+        "85% of tickets on DET (public side through 3)"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Munich (open-air), 9:30am ET: 45-48°F, calm (2-4 mph), dry. No weather factor.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Neutral site in Munich (Allianz Arena); both teams travel transatlantic.",
+      "rest_prep": "Both teams travel to Munich (neutral)."
+    },
+    {
+      "team": "NE",
+      "opponent": "DET",
+      "home_away": "away",
+      "win_prob": 0.5,
+      "summary": "Single-pass: the mirror of DET. Better yardage, but turnover-prone.",
+      "positives": [
+        "+42.0 yds/g vs DET +24.1; DET missing 3 starters; Goff limited"
+      ],
+      "negatives": [
+        "-1.22 TO/g; RB Henderson, CB Davis OUT"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Munich (open-air), 9:30am ET: 45-48°F, calm (2-4 mph), dry. No weather factor.",
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Neutral site in Munich (Allianz Arena); both teams travel transatlantic.",
+      "rest_prep": "Travel to Munich (neutral)."
+    },
+    {
+      "team": "PIT",
+      "opponent": "CIN",
+      "home_away": "away",
+      "win_prob": 0.48,
+      "summary": "Single-pass: the mirror of CIN. Off a bye with the better yardage.",
+      "positives": [
+        "Off a bye; +23.5 yds/g; Rodgers healthy"
+      ],
+      "negatives": [
+        "Road division game, Sunday night"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Cincinnati, Sunday night: 42-43°F at kickoff falling to ~39°F, calm, dry. Cold only; kickers may lose some distance late.",
+      "head_to_head": "Division rivalry; usually close. Rodgers vs Burrow.",
+      "venue_history": "Paycor Stadium, Sunday night; CIN back from Madrid, PIT off a bye.",
+      "rest_prep": "Off a Week 9 bye."
+    },
+    {
+      "team": "NO",
+      "opponent": "CAR",
+      "home_away": "home",
+      "win_prob": 0.47,
+      "summary": "Saturday refresh: no new evidence. NO's -45.8 yds/g vs CAR's +17.8 is a clear L16/L18 strike, compounded by OT Fuaga and C McCoy out; home dome and Okereke's absence only partly offset it.",
+      "positives": [
+        "Beat CLE 23-22 in OT",
+        "CAR LB Okereke OUT, RB Brooks doubtful"
+      ],
+      "negatives": [
+        "3-5, -45.8 yds/g vs CAR +17.8 (L16/L18)",
+        "OT Fuaga and C McCoy OUT",
+        "Shough vs Young about even"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Division series that has split in recent years.",
+      "venue_history": "Caesars Superdome; no notable trend found.",
+      "rest_prep": "NO home for a 2nd straight week, normal rest. CAR on normal rest."
+    },
+    {
+      "team": "CLE",
+      "opponent": "HOU",
+      "home_away": "home",
+      "win_prob": 0.47,
+      "summary": "Single-pass: the mirror of HOU. Watson back, facing a HOU pass rush missing two starters.",
+      "positives": [
+        "HOU pass rush gutted (Anderson DNP Friday) and OL banged up",
+        "Wind and rain suit CLE's run game; 3-0 at home as a dog"
+      ],
+      "negatives": [
+        "-23.6 yds/g; Watson's sack rate"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Cleveland, 1pm: 46-47°F, NW 12 mph easing to ~9, 33% light rain (47% at warmups), impact 3/5. Favors CLE's run-first style against a HOU front missing its edge rushers (a rare L9 tilt toward the dog).",
+      "head_to_head": "Infrequent AFC series; Stroud vs Watson is a first meeting as starters for these teams.",
+      "venue_history": "CLE has won all 3 home games this season as a slight dog; HOU's 2nd straight road game.",
+      "rest_prep": "Normal rest, home."
+    },
+    {
+      "team": "MIA",
+      "opponent": "IND",
+      "home_away": "away",
+      "win_prob": 0.46,
+      "summary": "Single-pass: the mirror of IND. McCord's first start vs an IND team that's worse by yardage.",
+      "positives": [
+        "IND -73.3 yds/g, worst passer rating"
+      ],
+      "negatives": [
+        "Kyle McCord's first career start; C Brewer, WR Wayne OUT; WR Bell doubtful"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent AFC series with no strong trend.",
+      "venue_history": "Lucas Oil Stadium (roof); Kyle McCord's first NFL start, on the road.",
+      "rest_prep": "Normal rest; road game."
+    },
+    {
+      "team": "LAC",
+      "opponent": "BAL",
+      "home_away": "away",
+      "win_prob": 0.45,
+      "summary": "Single-pass: the mirror of BAL. Herbert vs BAL's third QB in three weeks.",
+      "positives": [
+        "Herbert healthy; BAL starting Brissett; BAL secondary questionable"
+      ],
+      "negatives": [
+        "0-8, -53.4 yds/g; McConkey likely out; cross-country Monday night"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Baltimore, Monday night: ~45°F, 3 mph, dry (single source: Sharp Football).",
+      "head_to_head": "Infrequent series; Herbert has had success vs BAL in prior meetings.",
+      "venue_history": "M&T Bank Stadium, Monday night; LAC travels cross-country.",
+      "rest_prep": "Cross-country trip for Monday night."
+    },
+    {
+      "team": "MIN",
+      "opponent": "GB",
+      "home_away": "away",
+      "win_prob": 0.45,
+      "summary": "Single-pass: the mirror of GB. Cousins in, but key skill players out. Used in this pool; graded for other pools.",
+      "positives": [
+        "Cousins settled at QB; GB without Parsons, Jacobs; Franklin doubtful",
+        "Strong defense; low-total division game"
+      ],
+      "negatives": [
+        "Murray OUT; Jennings, Hockenson, Cashman OUT; Addison questionable; -11.6 yds/g"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "Lambeau, 1pm: 42-45°F, calm (2-3 mph), dry, sunny. No weather factor.",
+      "head_to_head": "Division rivalry; Cousins has a long record vs GB from his MIN years. MIN games have gone Under 7-1 this season.",
+      "venue_history": "Lambeau in mid-November; GB has a bye next week.",
+      "rest_prep": "6-day turnaround after Monday night; road division game."
+    },
+    {
+      "team": "LV",
+      "opponent": "SEA",
+      "home_away": "home",
+      "win_prob": 0.4,
+      "summary": "Single-pass: the mirror of SEA. A rookie's debut vs SEA's backup QB.",
+      "positives": [
+        "SEA backup Lock on the road; SEA OL missing LT and G"
+      ],
+      "negatives": [
+        "Rookie Mendoza's first start; -54.3 yds/g"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent series; first meeting for both starting QBs.",
+      "venue_history": "Allegiant Stadium dome; LV rookie Fernando Mendoza's first NFL start, at home.",
+      "rest_prep": "Home after a road loss."
+    },
+    {
+      "team": "DAL",
+      "opponent": "SF",
+      "home_away": "home",
+      "win_prob": 0.37,
+      "summary": "Single-pass: the mirror of SF. Dak at home vs an SF passing game missing Evans.",
+      "positives": [
+        "SF without Evans; Deebo limited"
+      ],
+      "negatives": [
+        "-12.6 yds/g; TE Ferguson, RB Goodson, S Locke OUT"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Rain likely outside (61-62%, gusts 22), but AT&T Stadium's roof is expected closed, so it's neutral.",
+      "head_to_head": "Classic rivalry; SF has won most recent meetings.",
+      "venue_history": "AT&T Stadium (roof); 55.5 total, a shootout expected.",
+      "rest_prep": "Home after a road win."
+    },
+    {
+      "team": "ATL",
+      "opponent": "KC",
+      "home_away": "home",
+      "win_prob": 0.37,
+      "summary": "Single-pass: the mirror of KC. Penix at home, outclassed by efficiency.",
+      "positives": [
+        "KC RB Walker III confirmed OUT; OL Moore out"
+      ],
+      "negatives": [
+        "3-6, -24.2 yds/g; WR Branch OUT"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Infrequent interconference series.",
+      "venue_history": "Mercedes-Benz Stadium (roof); ATL has struggled at home.",
+      "rest_prep": "Home after the Madrid trip."
+    },
+    {
+      "team": "ARI",
+      "opponent": "LA",
+      "home_away": "home",
+      "win_prob": 0.33,
+      "summary": "Single-pass: the mirror of LA. A rookie QB's debut vs a LA team with a gutted WR room.",
+      "positives": [
+        "LA without Nacua and Adams; beat LA 18-16 in October"
+      ],
+      "negatives": [
+        "Rookie Carson Beck's first start; -19.9 yds/g"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": "Division series that LA has largely controlled under McVay, though ARI won 18-16 at SoFi in Week 6.",
+      "venue_history": "State Farm Stadium (roof); LA's short trip; LA has a bye next week.",
+      "rest_prep": "Home on normal rest."
+    },
+    {
+      "team": "NYJ",
+      "opponent": "BUF",
+      "home_away": "home",
+      "win_prob": 0.28,
+      "summary": "Single-pass: the mirror of BUF. Better underlying numbers than its 2-7 record. Used in this pool; graded for other pools.",
+      "positives": [
+        "Better efficiency than record; BUF RT Spencer Brown out"
+      ],
+      "negatives": [
+        "2-7; Garrett Wilson questionable"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": true,
+      "weather": "MetLife, 1pm: 48-49°F, NW 11-13 mph, gusts to 22, dry (impact 2/5). Gusts may trim the deep passing game; not a signal against either side (L9).",
+      "head_to_head": "Division series; BUF has dominated in the Allen era, though NYJ games are often closer than the spread.",
+      "venue_history": "MetLife; BUF's 2nd straight road game.",
+      "rest_prep": "Home after a road loss."
+    },
+    {
+      "team": "TEN",
+      "opponent": "JAX",
+      "home_away": "home",
+      "win_prob": 0.22,
+      "summary": "Single-pass: the mirror of JAX.",
+      "positives": [
+        "JAX defensive rest-outs; division familiarity"
+      ],
+      "negatives": [
+        "1-7, -110.0 yds/g"
+      ],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": "Nashville, 1pm: 52°F, NE 5 mph, dry, sunny. No weather factor.",
+      "head_to_head": "Division series; JAX has won recent meetings.",
+      "venue_history": "Nissan Stadium; JAX's 2nd straight road game after 10 days rest.",
+      "rest_prep": "Off a Week 9 bye."
+    },
+    {
+      "team": "WAS",
+      "opponent": "NYG",
+      "home_away": "away",
+      "win_prob": null,
+      "summary": "Thursday night game already final before this analysis (WAS won 24-21). Not pickable.",
+      "positives": [],
+      "negatives": [],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": null,
+      "venue_history": null,
+      "rest_prep": "Played Thursday Nov 12."
+    },
+    {
+      "team": "NYG",
+      "opponent": "WAS",
+      "home_away": "home",
+      "win_prob": null,
+      "summary": "Thursday night game already final before this analysis (WAS won 24-21). Not pickable.",
+      "positives": [],
+      "negatives": [],
+      "trap_flags": [],
+      "is_largest_vegas_favorite": false,
+      "used_in_this_pool": false,
+      "weather": null,
+      "head_to_head": null,
+      "venue_history": null,
+      "rest_prep": "Played Thursday Nov 12."
+    }
+  ]
+}
