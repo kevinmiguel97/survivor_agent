@@ -83,6 +83,14 @@
       "home_away": "away",
       "result": "win",
       "win_prob_estimate": 0.72
+    },
+    {
+      "week": 11,
+      "team": "PIT",
+      "opponent": "PHI",
+      "home_away": "away",
+      "result": "pending",
+      "win_prob_estimate": 0.62
     }
   ]
 }
