@@ -25,6 +25,15 @@ import sys
 import nfl_data_py as nfl
 import pandas as pd
 
+# nfl_data_py.import_schedules() reads http://www.habitatring.com/games.csv, which
+# started returning 404 in Dec 2026. nflverse publishes the same file on GitHub.
+SCHEDULES_URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
+
+
+def import_schedules(years):
+    scheds = pd.read_csv(SCHEDULES_URL)
+    return scheds[scheds["season"].isin(years)]
+
 
 def _sanitize(obj):
     """Recursively replace float NaN with None so output is strict, parseable JSON."""
@@ -136,7 +145,7 @@ def main():
     week = args.week
     prior_season = season - 1
 
-    schedules = nfl.import_schedules([prior_season, season])
+    schedules = import_schedules([prior_season, season])
     teams_df = nfl.import_team_desc()
     teams_meta = {
         row["team_abbr"]: {

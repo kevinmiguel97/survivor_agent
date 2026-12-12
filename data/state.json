@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "current_week": 12,
+  "current_week": 14,
   "status": "eliminated",
   "mistake_count": 3,
   "picks": [
@@ -97,8 +97,24 @@
       "team": "NYG",
       "opponent": "IND",
       "home_away": "away",
-      "result": "pending",
+      "result": "win",
       "win_prob_estimate": 0.68
+    },
+    {
+      "week": 13,
+      "team": "ARI",
+      "opponent": "PHI",
+      "home_away": "home",
+      "result": "win",
+      "win_prob_estimate": null
+    },
+    {
+      "week": 14,
+      "team": "CAR",
+      "opponent": "NO",
+      "home_away": "home",
+      "result": "pending",
+      "win_prob_estimate": 0.67
     }
   ]
 }

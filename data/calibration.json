@@ -4310,42 +4310,481 @@
           "trap_flags": []
         }
       ]
+    },
+    {
+      "week": 12,
+      "reviewed_at": "2026-12-12T16:40:43-06:00",
+      "board_source": "data/history/week_analysis_2026_wk12.json",
+      "games_final_count": 16,
+      "games_pending_count": 0,
+      "recommendation": "NYG",
+      "recommendation_result": "win",
+      "largest_vegas_favorite": {
+        "team": "DAL",
+        "raw_vegas_prob": 0.796,
+        "actual_result": "loss"
+      },
+      "trap_flags_grading": [],
+      "no_lazy_favorite_policy_outcome": "saved_a_pick",
+      "brier_score": 0.2121,
+      "teams_graded": 32,
+      "bucket_calibration": [
+        {
+          "bucket": "<50%",
+          "predicted_avg": 0.376,
+          "actual_win_rate": 0.286,
+          "n": 14
+        },
+        {
+          "bucket": "50-59%",
+          "predicted_avg": 0.524,
+          "actual_win_rate": 0.6,
+          "n": 10
+        },
+        {
+          "bucket": "60-69%",
+          "predicted_avg": 0.65,
+          "actual_win_rate": 0.667,
+          "n": 6
+        },
+        {
+          "bucket": "70-79%",
+          "predicted_avg": 0.77,
+          "actual_win_rate": 1.0,
+          "n": 1
+        },
+        {
+          "bucket": "80-89%",
+          "predicted_avg": 0.83,
+          "actual_win_rate": 1.0,
+          "n": 1
+        },
+        {
+          "bucket": "90-100%",
+          "predicted_avg": null,
+          "actual_win_rate": null,
+          "n": 0
+        }
+      ],
+      "team_results": [
+        {
+          "team": "JAX",
+          "opponent": "TEN",
+          "predicted_win_prob": 0.83,
+          "actual_result": "win",
+          "brier_component": 0.0289,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CIN",
+          "opponent": "NO",
+          "predicted_win_prob": 0.77,
+          "actual_result": "win",
+          "brier_component": 0.0529,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NYG",
+          "opponent": "IND",
+          "predicted_win_prob": 0.68,
+          "actual_result": "win",
+          "brier_component": 0.1024,
+          "recap_tier": "deep",
+          "recap": "Our pick (and the recommendation) won 34-30 at IND, rallying from 10 down in the 4th quarter. Xavier Gipson's 67-yd punt-return TD with 6:48 left gave NYG the lead. Richardson was solid in his return (14/25, 198, a rushing TD) and Jonathan Taylor ran for 133 and 2 TDs. This was exactly the get-right risk the Skeptic flagged; NYG survived it on special teams.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DAL",
+          "opponent": "PHI",
+          "predicted_win_prob": 0.65,
+          "actual_result": "loss",
+          "brier_component": 0.4225,
+          "recap_tier": "deep",
+          "recap": "The excluded largest unused favorite LOST 39-38 on Thanksgiving to PHI's raw backup Joe Milton after leading by 21 in the 3rd quarter. A blocked-punt TD started the comeback; Dak was sacked on a failed 4th-and-1 with 55 seconds left, and Jake Elliott hit a 59-yd FG with 2 seconds left. The policy SAVED a pick (NYG won). The L18 cap (sub-.500, negative yards diff) was right.",
+          "is_largest_vegas_favorite": true,
+          "trap_flags": []
+        },
+        {
+          "team": "CLE",
+          "opponent": "LV",
+          "predicted_win_prob": 0.65,
+          "actual_result": "loss",
+          "brier_component": 0.4225,
+          "recap_tier": "deep",
+          "recap": "CLE (0.65) lost 16-13 at home to LV in rain on Sunday night: rookie Mendoza's first win. CLE sacked him 6 times (78% pressure rate) but fumbled the second-half kickoff, and Gay's FG with 6:38 left won it. Watson was hurt late. A favorite with a negative own yards diff (-12.2) against a rookie, in weather that compressed scoring (L9).",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "HOU",
+          "opponent": "BAL",
+          "predicted_win_prob": 0.64,
+          "actual_result": "win",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIN",
+          "opponent": "ATL",
+          "predicted_win_prob": 0.64,
+          "actual_result": "win",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NYJ",
+          "opponent": "MIA",
+          "predicted_win_prob": 0.64,
+          "actual_result": "win",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "TB",
+          "opponent": "CAR",
+          "predicted_win_prob": 0.59,
+          "actual_result": "loss",
+          "brier_component": 0.3481,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "WAS",
+          "opponent": "ARI",
+          "predicted_win_prob": 0.57,
+          "actual_result": "win",
+          "brier_component": 0.1849,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BUF",
+          "opponent": "KC",
+          "predicted_win_prob": 0.53,
+          "actual_result": "win",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CHI",
+          "opponent": "DET",
+          "predicted_win_prob": 0.53,
+          "actual_result": "win",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DEN",
+          "opponent": "PIT",
+          "predicted_win_prob": 0.51,
+          "actual_result": "loss",
+          "brier_component": 0.2601,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NE",
+          "opponent": "LAC",
+          "predicted_win_prob": 0.51,
+          "actual_result": "win",
+          "brier_component": 0.2401,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LA",
+          "opponent": "GB",
+          "predicted_win_prob": 0.5,
+          "actual_result": "win",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "SF",
+          "opponent": "SEA",
+          "predicted_win_prob": 0.5,
+          "actual_result": "win",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "GB",
+          "opponent": "LA",
+          "predicted_win_prob": 0.5,
+          "actual_result": "loss",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "SEA",
+          "opponent": "SF",
+          "predicted_win_prob": 0.5,
+          "actual_result": "loss",
+          "brier_component": 0.25,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "PIT",
+          "opponent": "DEN",
+          "predicted_win_prob": 0.49,
+          "actual_result": "win",
+          "brier_component": 0.2601,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LAC",
+          "opponent": "NE",
+          "predicted_win_prob": 0.49,
+          "actual_result": "loss",
+          "brier_component": 0.2401,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "DET",
+          "opponent": "CHI",
+          "predicted_win_prob": 0.47,
+          "actual_result": "loss",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "KC",
+          "opponent": "BUF",
+          "predicted_win_prob": 0.47,
+          "actual_result": "loss",
+          "brier_component": 0.2209,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ARI",
+          "opponent": "WAS",
+          "predicted_win_prob": 0.43,
+          "actual_result": "loss",
+          "brier_component": 0.1849,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "CAR",
+          "opponent": "TB",
+          "predicted_win_prob": 0.41,
+          "actual_result": "win",
+          "brier_component": 0.3481,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "MIA",
+          "opponent": "NYJ",
+          "predicted_win_prob": 0.36,
+          "actual_result": "loss",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "BAL",
+          "opponent": "HOU",
+          "predicted_win_prob": 0.36,
+          "actual_result": "loss",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "ATL",
+          "opponent": "MIN",
+          "predicted_win_prob": 0.36,
+          "actual_result": "loss",
+          "brier_component": 0.1296,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "LV",
+          "opponent": "CLE",
+          "predicted_win_prob": 0.35,
+          "actual_result": "win",
+          "brier_component": 0.4225,
+          "recap_tier": "deep",
+          "recap": "LV (0.35) won 16-13 at CLE: rookie Mendoza's first NFL win.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "PHI",
+          "opponent": "DAL",
+          "predicted_win_prob": 0.35,
+          "actual_result": "win",
+          "brier_component": 0.4225,
+          "recap_tier": "deep",
+          "recap": "PHI (0.35) won 39-38 at DAL, the largest comeback on Thanksgiving in NFL history, behind raw backup Joe Milton.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "IND",
+          "opponent": "NYG",
+          "predicted_win_prob": 0.32,
+          "actual_result": "loss",
+          "brier_component": 0.1024,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "NO",
+          "opponent": "CIN",
+          "predicted_win_prob": 0.23,
+          "actual_result": "loss",
+          "brier_component": 0.0529,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        },
+        {
+          "team": "TEN",
+          "opponent": "JAX",
+          "predicted_win_prob": 0.17,
+          "actual_result": "loss",
+          "brier_component": 0.0289,
+          "recap_tier": "numeric_only",
+          "recap": null,
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        }
+      ]
+    },
+    {
+      "week": 13,
+      "reviewed_at": "2026-12-12T16:41:01-06:00",
+      "board_source": null,
+      "games_final_count": 14,
+      "games_pending_count": 0,
+      "recommendation": null,
+      "recommendation_result": null,
+      "largest_vegas_favorite": null,
+      "trap_flags_grading": [],
+      "no_lazy_favorite_policy_outcome": "undetermined",
+      "brier_score": null,
+      "teams_graded": 0,
+      "bucket_calibration": [],
+      "team_results": [
+        {
+          "team": "ARI",
+          "opponent": "PHI",
+          "predicted_win_prob": null,
+          "actual_result": "win",
+          "brier_component": null,
+          "recap_tier": "outcome_only",
+          "recap": "User's pick, registered without a survivor-pick run (no board). ARI beat PHI 39-38 at home (Kedon Slovis at QB vs Joe Milton). Bare outcome log only; no calibration grading possible.",
+          "is_largest_vegas_favorite": false,
+          "trap_flags": []
+        }
+      ],
+      "note": "No survivor-pick board was generated for Week 13, so only the user's pick outcome is logged."
     }
   ],
   "season_summary": {
-    "weeks_reviewed": 11,
-    "total_teams_graded": 302,
-    "running_brier_score": 0.2143,
+    "weeks_reviewed": 13,
+    "total_teams_graded": 334,
+    "running_brier_score": 0.2141,
     "running_bucket_calibration": [
       {
         "bucket": "<50%",
         "predicted_avg": 0.378,
-        "actual_win_rate": 0.303,
-        "n": 145
+        "actual_win_rate": 0.302,
+        "n": 159
       },
       {
         "bucket": "50-59%",
-        "predicted_avg": 0.543,
-        "actual_win_rate": 0.625,
-        "n": 88
+        "predicted_avg": 0.541,
+        "actual_win_rate": 0.622,
+        "n": 98
       },
       {
         "bucket": "60-69%",
-        "predicted_avg": 0.641,
-        "actual_win_rate": 0.718,
-        "n": 39
+        "predicted_avg": 0.642,
+        "actual_win_rate": 0.711,
+        "n": 45
       },
       {
         "bucket": "70-79%",
-        "predicted_avg": 0.742,
-        "actual_win_rate": 0.81,
-        "n": 21
+        "predicted_avg": 0.744,
+        "actual_win_rate": 0.818,
+        "n": 22
       },
       {
         "bucket": "80-89%",
         "predicted_avg": 0.83,
-        "actual_win_rate": 0.778,
-        "n": 9
+        "actual_win_rate": 0.8,
+        "n": 10
       },
       {
         "bucket": "90-100%",
@@ -4357,7 +4796,7 @@
     "no_lazy_favorite_policy_record": {
       "no_cost": 7,
       "cost_a_pick": 2,
-      "saved_a_pick": 2
+      "saved_a_pick": 3
     },
     "trap_flag_policy_record": {
       "validated": 4,
@@ -4553,6 +4992,20 @@
       "added_at": "2026-11-25T17:23:20-05:00",
       "criteria_area": "vegas_favorite_bias",
       "lesson": "The no-lazy-favorite policy cost a pick in Week 11 (season record: 7 no-cost, 2 cost, 2 saved). DEN (largest unused favorite) won 38-24 despite an L16 cap to 0.61. Pattern: big favorites facing ROOKIE or first-few-starts QBs have won comfortably (LA 34-6 vs Beck in Week 10, DEN 38-24 vs Mendoza in Week 11), unlike the L7 cases built on veteran backups (2-4). Don't apply the L16 efficiency cap as hard when the favorite's pass rush faces a sack-prone rookie making one of his first starts. The exclusion policy stands, but the Arbiter's number for such favorites should sit closer to market."
+    },
+    {
+      "id": "L28",
+      "added_week": 12,
+      "added_at": "2026-12-12T16:40:43-06:00",
+      "criteria_area": "vegas_favorite_bias",
+      "lesson": "The no-lazy-favorite policy saved its 3rd pick (season: 7 no-cost, 2 cost, 3 saved). DAL, the largest unused favorite (~80% market), blew a 21-point lead and lost 39-38 to PHI's raw backup Joe Milton, while NYG won. The Arbiter had already cut DAL to 0.65 under L18 (sub-.500, negative yards diff). When the largest favorite is ALSO L18-capped, the exclusion is doubly justified and the market number is especially inflated (78% of money was on DAL)."
+    },
+    {
+      "id": "L29",
+      "added_week": 12,
+      "added_at": "2026-12-12T16:40:43-06:00",
+      "criteria_area": "other",
+      "lesson": "Qualify L27 (big favorites vs rookie or raw QBs win comfortably). It held for favorites with real efficiency (LA vs Beck), but in Week 12 BOTH favorites with a NEGATIVE own yards diff facing a raw or rookie QB lost: DAL (-11.1) to Joe Milton and CLE (-12.2) to Fernando Mendoza. L27 should only lift favorites whose own yards diff is positive. For negative-yards-diff favorites, the L16/L18 caps take precedence even against a rookie, and weather that compresses scoring (L9; CLE in rain) makes the rookie's mistakes less decisive."
     }
   ]
 }

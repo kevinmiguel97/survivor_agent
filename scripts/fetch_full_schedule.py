@@ -14,6 +14,11 @@ import math
 from pathlib import Path
 
 import nfl_data_py as nfl
+import pandas as pd
+
+# nfl_data_py.import_schedules() reads http://www.habitatring.com/games.csv, which
+# started returning 404 in Dec 2026. nflverse publishes the same file on GitHub.
+SCHEDULES_URL = "https://github.com/nflverse/nfldata/raw/master/data/games.csv"
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_PATH = REPO_ROOT / "data" / "full_schedule.json"
@@ -39,7 +44,8 @@ def main():
         today = datetime.date.today()
         season = today.year if today.month >= 8 else today.year - 1
 
-    schedules = nfl.import_schedules([season])
+    schedules = pd.read_csv(SCHEDULES_URL)
+    schedules = schedules[schedules["season"].isin([season])]
     teams_df = nfl.import_team_desc()
     teams_meta = {
         row["team_abbr"]: {
